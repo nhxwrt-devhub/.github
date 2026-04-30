@@ -1,18 +1,17 @@
 
-# NHX-SOM Product Line Developer Platform Resource Site
+# nhxwrt Developer Center
 
----
 
 # Step 1: Become a Bitswrt Hardware or Software Developer
 
 **Note:**
 1. Follow the steps below to apply for a developer account, activate your developer account, and become a hardware or software developer. Finally, apply for other resources based on your needs. Contact sales or technical support for approval.
-1. Click the **Apply For Developer Account** button on the https://console.bitswrt.com/register page to apply for a developer account.
+1. Visit https://one.bitswrt.com/signup and submit the developer-account application form.
 1. The following page response confirms that your account application is complete and awaiting review (**manual review within 24 hours**).
    ```
    Your access request is already processing. You'll be notified when your request has been approved.
    ```
-1. Click the Login button on the https://console.bitswrt.com/login page. If the login is successful, you will be redirected to the https://console.bitswrt.com/readme/home page, which proves that your account has been activated.
+1. Once approved, you'll receive an email with a Microsoft Entra ID invitation link. Follow the link to activate your account, then visit https://console.bitswrt.com/authed to sign in. On success you'll be redirected to https://console.bitswrt.com/home/readme — that confirms your account is active.
 
 ---
 
@@ -27,6 +26,16 @@
 - [All Available Permission Groups](https://myaccess.microsoft.com/@xxoo.onmicrosoft.com#/access-packages/available)
 
 - [View All Already Obtained Permission Groups](https://myaccess.microsoft.com/@xxoo.onmicrosoft.com#/access-packages/active)
+
+
+
+# Step 3: Access developer resources
+- **Main Site**: https://console.bitswrt.com
+- **Project Pages**: https://console.bitswrt.com/repos/my
+- **Wiki Documentation**: https://console.bitswrt.com/wiki/my
+- **Token Management**: https://console.bitswrt.com/auth/tokens/my
+
+
 
 # Contact Information
 - **Sales Team**: info_sales@bitswrt.com
